@@ -1,0 +1,22 @@
+[Unit]
+Description=SearXNG Search Hub
+After=network.target
+
+[Service]
+Type=simple
+User=searxng-sso
+Group=searxng-sso
+ExecStart=/usr/local/searxng-sso/bin/searxng-sso
+Environment=DATA_DIR=/usr/local/searxng-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/searxng-sso/data /usr/local/searxng-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
