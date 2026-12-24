@@ -1,0 +1,181 @@
+[zh-cn]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: SearXNG 的 TOS 认证网关、访问审计与 webhook 事件入口；把搜索查询/引擎错误/限流/配置变更事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: SearXNG 的 TOS 认证网关、访问审计与 webhook 事件入口；把搜索查询/引擎错误/限流/配置变更事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: SearXNG 的 TOS 认证网关、访问审计与 webhook 事件入口；把搜索查询/引擎错误/限流/配置变更事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: SearXNG 的 TOS 认证网关、访问审计与 webhook 事件入口；把搜索查询/引擎错误/限流/配置变更事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "SearXNG Search Hub"
+auth = "Awa"
+descript = "SearXNG Search Hub: TOS-authenticated gateway, access audit and webhook event bridge for SearXNG. Normalizes search query, engine error, rate-limit and config-change events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/searxng-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
